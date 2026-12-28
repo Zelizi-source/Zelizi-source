@@ -24,8 +24,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dafa17ggD/Dafa17ggD/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dafa17ggD/Dafa17ggD/output/snake-light.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/Dafa17ggD/Dafa17ggD/output/snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img alt="Cobalt snake animation" src="./assets/snake-dark.svg" width="100%" />
   </picture>
 </p>
