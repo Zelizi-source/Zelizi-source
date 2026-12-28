@@ -1,23 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Dafasys">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 186" width="760" height="186" role="img" aria-label="Dafasys">
   <defs>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
       <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#6366f1" />
-      <stop offset="100%" stop-color="#c084fc" />
-    </linearGradient>
-
-    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.88" />
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="35%" stop-color="#6366f1" />
+      <stop offset="70%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="760 0" dur="6s" repeatCount="indefinite" />
     </linearGradient>
 
     <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
       <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="65%" stop-color="#c084fc" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#c084fc" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
     </linearGradient>
 
@@ -27,107 +21,57 @@
       <stop offset="100%" stop-color="#c084fc" />
     </linearGradient>
 
-    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="14%" stop-color="#ffffff" stop-opacity="1" />
-      <stop offset="86%" stop-color="#ffffff" stop-opacity="1" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0e14" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0e14" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="1" />
     </linearGradient>
 
     <radialGradient id="ambientGlow" cx="50%" cy="48%" r="48%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08" />
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.26" />
+      <stop offset="58%" stop-color="#38bdf8" stop-opacity="0.07" />
       <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
     </radialGradient>
 
-    <clipPath id="frameClip">
-      <rect x="1" y="1" width="898" height="218" rx="14" ry="14" />
-    </clipPath>
-    <clipPath id="beamClip">
-      <rect x="250" y="141" width="400" height="4" rx="2" />
-    </clipPath>
-    <mask id="ribbonMask">
-      <rect x="0" y="0" width="900" height="220" fill="url(#edgeFade)" />
-    </mask>
-    <mask id="wordMask">
-      <text x="450" y="120" text-anchor="middle" class="name" fill="#ffffff">DAFASYS</text>
-    </mask>
+    <clipPath id="frameClip"><rect x="1" y="1" width="758" height="184" rx="12" ry="12" /></clipPath>
+    <clipPath id="beamClip"><rect x="210" y="120" width="340" height="4" rx="2" /></clipPath>
 
     <style>
-      .name {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif;
-        font-size: 74px;
-        font-weight: 900;
-        letter-spacing: 6px;
-      }
-      .sub {
-        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 13.5px;
-        font-weight: 500;
-        letter-spacing: 4px;
-        fill: #9ca3af;
-      }
-      .wave-a { animation: slideA 5.2s linear infinite; will-change: transform; }
-      .sheen { animation: sweepSheen 3.8s ease-in-out infinite; will-change: transform; }
-      .beam { animation: slideBeam 2.6s linear infinite; will-change: transform; }
-      .p1 { animation: rise 4.8s linear -0.6s infinite; }
-      .p2 { animation: rise 5.8s linear -2.4s infinite; }
-      .p3 { animation: rise 4.4s linear -1.5s infinite; }
-      .p4 { animation: rise 5.2s linear -3.4s infinite; }
-      @keyframes slideA { from { transform: translateX(0px); } to { transform: translateX(-300px); } }
-      @keyframes sweepSheen {
-        0% { transform: translateX(-200px) skewX(-22deg); }
-        50%, 100% { transform: translateX(960px) skewX(-22deg); }
-      }
-      @keyframes slideBeam {
-        from { transform: translateX(130px); }
-        to { transform: translateX(670px); }
-      }
-      @keyframes rise {
-        0% { transform: translate3d(0px, 0px, 0); opacity: 0; }
-        20% { opacity: 0.85; }
-        80% { opacity: 0.6; }
-        100% { transform: translate3d(18px, -180px, 0); opacity: 0; }
-      }
+      .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 62px; font-weight: 900; letter-spacing: 5px; }
+      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 500; letter-spacing: 3.5px; fill: #9ca3af; }
+      .wave { animation: slideW 6s linear infinite; }
+      .beam { animation: slideB 3s linear infinite; }
+      @keyframes slideW { from { transform: translateX(0px); } to { transform: translateX(-260px); } }
+      @keyframes slideB { from { transform: translateX(100px); } to { transform: translateX(570px); } }
     </style>
   </defs>
 
   <g clip-path="url(#frameClip)">
-    <rect x="0" y="0" width="900" height="220" fill="#0b0e14" />
-    <ellipse cx="450" cy="106" rx="350" ry="92" fill="url(#ambientGlow)" />
+    <rect x="0" y="0" width="760" height="186" fill="#0b0e14" />
+    <ellipse cx="380" cy="90" rx="295" ry="76" fill="url(#ambientGlow)" />
 
-    <!-- Single GPU-composited ribbon (faked soft glow via layered strokes, zero blur filter) -->
-    <g mask="url(#ribbonMask)">
-      <g class="wave-a">
-        <path d="M 0 130 C 55 96 95 96 150 130 C 205 164 245 164 300 130 C 355 96 395 96 450 130 C 505 164 545 164 600 130 C 655 96 695 96 750 130 C 805 164 845 164 900 130 C 955 96 995 96 1050 130 C 1105 164 1145 164 1200 130"
-              fill="none" stroke="url(#ribbonGrad)" stroke-width="10" stroke-opacity="0.12" />
-        <path d="M 0 130 C 55 96 95 96 150 130 C 205 164 245 164 300 130 C 355 96 395 96 450 130 C 505 164 545 164 600 130 C 655 96 695 96 750 130 C 805 164 845 164 900 130 C 955 96 995 96 1050 130 C 1105 164 1145 164 1200 130"
-              fill="none" stroke="url(#ribbonGrad)" stroke-width="1.8" stroke-opacity="0.65" />
-      </g>
+    <!-- Single ultra-light wave with static edge-fade rects (zero alpha mask!) -->
+    <g class="wave">
+      <path d="M 0 112 C 48 84 82 84 130 112 C 178 140 212 140 260 112 C 308 84 342 84 390 112 C 438 140 472 140 520 112 C 568 84 602 84 650 112 C 698 140 732 140 780 112 C 828 84 862 84 910 112 C 958 140 992 140 1040 112"
+            fill="none" stroke="url(#ribbonGrad)" stroke-width="6" stroke-opacity="0.11" />
+      <path d="M 0 112 C 48 84 82 84 130 112 C 178 140 212 140 260 112 C 308 84 342 84 390 112 C 438 140 472 140 520 112 C 568 84 602 84 650 112 C 698 140 732 140 780 112 C 828 84 862 84 910 112 C 958 140 992 140 1040 112"
+            fill="none" stroke="url(#ribbonGrad)" stroke-width="1.5" stroke-opacity="0.58" />
     </g>
+    <rect x="0" y="0" width="110" height="186" fill="url(#fadeL)" />
+    <rect x="650" y="0" width="110" height="186" fill="url(#fadeR)" />
 
-    <!-- 4 lightweight floating particles -->
-    <g>
-      <circle class="p1" cx="170" cy="212" r="2" fill="#38bdf8" />
-      <circle class="p2" cx="340" cy="216" r="2.2" fill="#6366f1" />
-      <circle class="p3" cx="565" cy="212" r="2" fill="#c084fc" />
-      <circle class="p4" cx="740" cy="216" r="2.1" fill="#38bdf8" />
-    </g>
+    <text x="380" y="102" text-anchor="middle" class="name" fill="url(#nameGrad)">DAFASYS</text>
 
-    <!-- Crisp Cobalt wordmark + glossy sheen sweep -->
-    <text x="450" y="120" text-anchor="middle" class="name" fill="url(#nameGrad)">DAFASYS</text>
-    <g mask="url(#wordMask)">
-      <rect class="sheen" x="0" y="50" width="140" height="92" fill="url(#sheenGrad)" />
-    </g>
-
-    <!-- GPU-composited sliding underline beam -->
-    <rect x="250" y="142" width="400" height="2" rx="1" fill="#232a36" />
+    <rect x="210" y="121" width="340" height="1.8" rx="1" fill="#232a36" />
     <g clip-path="url(#beamClip)">
-      <rect class="beam" x="0" y="141.5" width="120" height="3" rx="1.5" fill="url(#beamGrad)" />
+      <rect class="beam" x="0" y="120.5" width="100" height="2.8" rx="1.4" fill="url(#beamGrad)" />
     </g>
 
-    <text x="450" y="174" text-anchor="middle" class="sub">CODE  ·  TOOLS  ·  AUTOMATION</text>
+    <text x="380" y="148" text-anchor="middle" class="sub">CODE  ·  TOOLS  ·  AUTOMATION</text>
   </g>
 
-  <rect x="1" y="1" width="898" height="218" rx="14" ry="14" fill="none" stroke="#21262d" stroke-width="1" />
+  <rect x="1" y="1" width="758" height="184" rx="12" ry="12" fill="none" stroke="#21262d" stroke-width="1" />
 </svg>
