@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2026 Zelizi-source (Zelizi). All Rights Reserved. Unauthorized copying or reuse is prohibited. -->
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zelizi-source/Zelizi-source/main/assets/banner-dark.gif?v=6" />
