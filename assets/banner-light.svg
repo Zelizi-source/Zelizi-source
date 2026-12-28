@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Dafasys">
+  <defs>
+    <linearGradient id="nameGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7">
+        <animate attributeName="stop-color" values="#0284c7;#4f46e5;#9333ea;#0284c7" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#4f46e5">
+        <animate attributeName="stop-color" values="#4f46e5;#9333ea;#0284c7;#4f46e5" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#9333ea">
+        <animate attributeName="stop-color" values="#9333ea;#0284c7;#4f46e5;#9333ea" dur="5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="sheenGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbonGradAL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="edgeFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="14%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="86%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="frameClipL">
+      <rect x="1" y="1" width="898" height="218" rx="14" ry="14" />
+    </clipPath>
+    <mask id="ribbonMaskL">
+      <rect x="0" y="0" width="900" height="220" fill="url(#edgeFadeL)" />
+    </mask>
+    <mask id="wordMaskL">
+      <text x="450" y="120" text-anchor="middle" class="name" fill="#ffffff">DAFASYS</text>
+    </mask>
+
+    <style>
+      .name {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif;
+        font-size: 74px;
+        font-weight: 900;
+        letter-spacing: 6px;
+      }
+      .sub {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13.5px;
+        font-weight: 500;
+        letter-spacing: 4px;
+        fill: #57606a;
+      }
+      .wave-a { animation: slideAL 4.6s linear infinite; }
+      .wave-b { animation: slideBL 6.8s linear infinite; }
+      .sheen { animation: sweepSheenL 3.6s ease-in-out infinite; }
+      .beam { stroke-dasharray: 90 350; animation: shootBeamL 2.4s linear infinite; }
+      .p1 { animation: riseL 4.4s linear -0.6s infinite; }
+      .p2 { animation: riseL 5.4s linear -2.1s infinite; }
+      .p3 { animation: riseL 4.1s linear -1.4s infinite; }
+      .p4 { animation: riseL 5.8s linear -3.2s infinite; }
+      @keyframes slideAL { from { transform: translateX(0px); } to { transform: translateX(-300px); } }
+      @keyframes slideBL { from { transform: translateX(-450px); } to { transform: translateX(0px); } }
+      @keyframes sweepSheenL {
+        0% { transform: translateX(-220px) skewX(-24deg); }
+        52% { transform: translateX(980px) skewX(-24deg); }
+        100% { transform: translateX(980px) skewX(-24deg); }
+      }
+      @keyframes shootBeamL { from { stroke-dashoffset: 440; } to { stroke-dashoffset: 0; } }
+      @keyframes riseL {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        18% { opacity: 0.7; }
+        82% { opacity: 0.45; }
+        100% { transform: translate(22px, -185px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClipL)">
+    <rect x="0" y="0" width="900" height="220" fill="#f8fafc" />
+    <g mask="url(#ribbonMaskL)">
+      <g class="wave-b" opacity="0.35">
+        <path d="M 0 116 C 82 66 143 66 225 116 C 307 166 368 166 450 116 C 532 66 593 66 675 116 C 757 166 818 166 900 116 C 982 66 1043 66 1125 116 C 1207 166 1268 166 1350 116"
+              fill="none" stroke="url(#ribbonGradAL)" stroke-width="1.5" />
+      </g>
+      <g class="wave-a" opacity="0.5">
+        <path d="M 0 132 C 55 96 95 96 150 132 C 205 168 245 168 300 132 C 355 96 395 96 450 132 C 505 168 545 168 600 132 C 655 96 695 96 750 132 C 805 168 845 168 900 132 C 955 96 995 96 1050 132 C 1105 168 1145 168 1200 132"
+              fill="none" stroke="url(#ribbonGradAL)" stroke-width="1.8" />
+      </g>
+    </g>
+
+    <g>
+      <circle class="p1" cx="180" cy="212" r="2" fill="#4f46e5" />
+      <circle class="p2" cx="350" cy="216" r="2" fill="#0284c7" />
+      <circle class="p3" cx="580" cy="212" r="2" fill="#9333ea" />
+      <circle class="p4" cx="740" cy="216" r="2" fill="#4f46e5" />
+    </g>
+
+    <text x="450" y="120" text-anchor="middle" class="name" fill="url(#nameGradL)">DAFASYS</text>
+    <g mask="url(#wordMaskL)">
+      <rect class="sheen" x="0" y="50" width="150" height="92" fill="url(#sheenGradL)" />
+    </g>
+
+    <line x1="250" y1="143" x2="650" y2="143" stroke="#d0d7de" stroke-width="1.5" stroke-linecap="round" />
+    <line class="beam" x1="250" y1="143" x2="650" y2="143" stroke="url(#nameGradL)" stroke-width="2.5" stroke-linecap="round" />
+    <text x="450" y="174" text-anchor="middle" class="sub">CODE  ·  TOOLS  ·  AUTOMATION</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="218" rx="14" ry="14" fill="none" stroke="#d0d7de" stroke-width="1" />
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="Tech Stack">
+  <defs>
+    <style>
+      .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #1f2328; }
+      .role { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #656d76; }
+      .logo-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 900; }
+    </style>
+  </defs>
+
+  <g transform="translate(0, 4)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#3178C6" />
+    <text x="54" y="52" text-anchor="end" class="logo-txt" font-size="21" fill="#ffffff">TS</text>
+    <text x="74" y="36" class="name">TypeScript</text>
+    <text x="74" y="54" class="role">Web &amp; CLI</text>
+  </g>
+  <g transform="translate(229, 4)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#e0f2fe" />
+    <polygon points="27,32 39,23 51,32 51,48 39,53 27,44" fill="#0175C2" />
+    <polygon points="27,32 39,23 51,32 39,40" fill="#13B9FD" />
+    <polygon points="39,40 51,32 51,48 39,53" fill="#02569B" />
+    <text x="74" y="36" class="name">Dart</text>
+    <text x="74" y="54" class="role">Cross-Platform</text>
+  </g>
+  <g transform="translate(458, 4)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#e0f2fe" />
+    <polygon points="39,22 48,22 33,37 28,32" fill="#54C5F8" />
+    <polygon points="39,34 48,34 36,46 31,41" fill="#29B6F6" />
+    <polygon points="36,46 41,41 48,53 39,53" fill="#01579B" />
+    <text x="74" y="36" class="name">Flutter</text>
+    <text x="74" y="54" class="role">Mobile &amp; UI</text>
+  </g>
+  <g transform="translate(687, 4)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#F7DF1E" />
+    <text x="54" y="52" text-anchor="end" class="logo-txt" font-size="21" fill="#111827">JS</text>
+    <text x="74" y="36" class="name">JavaScript</text>
+    <text x="74" y="54" class="role">Frontend &amp; API</text>
+  </g>
+
+  <g transform="translate(0, 96)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#eff6ff" />
+    <path d="M 38 23 C 31 23 31 26 31 29 L 31 33 L 39 33 L 39 34.5 L 28 34.5 C 25 34.5 24 37 24 40 C 24 43.5 25.5 45.5 28 45.5 L 31 45.5 L 31 42 C 31 39 33 37 36 37 L 43 37 C 45 37 46 35.5 46 33 L 46 28 C 46 25 43.5 23 38 23 Z" fill="#3776AB" />
+    <path d="M 38 53 C 45 53 45 50 45 47 L 45 43 L 37 43 L 37 41.5 L 48 41.5 C 51 41.5 52 39 52 36 C 52 32.5 50.5 30.5 48 30.5 L 45 30.5 L 45 34 C 45 37 43 39 40 39 L 33 39 C 31 39 30 40.5 30 43 L 30 48 C 30 51 32.5 53 38 53 Z" fill="#eab308" />
+    <circle cx="34.5" cy="27.5" r="1.4" fill="#ffffff" />
+    <circle cx="41.5" cy="48.5" r="1.4" fill="#111827" />
+    <text x="74" y="36" class="name">Python</text>
+    <text x="74" y="54" class="role">Automation</text>
+  </g>
+  <g transform="translate(229, 96)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#ecfdf5" />
+    <polygon points="38,22 51,29.5 51,46.5 38,54 25,46.5 25,29.5" fill="none" stroke="#16a34a" stroke-width="2.2" />
+    <text x="38" y="42.5" text-anchor="middle" class="logo-txt" font-size="13" fill="#15803d">NODE</text>
+    <text x="74" y="36" class="name">Node.js</text>
+    <text x="74" y="54" class="role">Backend Runtime</text>
+  </g>
+  <g transform="translate(458, 96)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#eff6ff" />
+    <circle cx="37" cy="39" r="16" fill="none" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 2.5" />
+    <circle cx="37" cy="39" r="11.5" fill="#1d4ed8" />
+    <circle cx="42" cy="34" r="3" fill="#ffffff" />
+    <circle cx="49" cy="27" r="3" fill="#2563eb" />
+    <text x="74" y="36" class="name">Lua</text>
+    <text x="74" y="54" class="role">Scripting</text>
+  </g>
+  <g transform="translate(687, 96)">
+    <rect x="0.5" y="0.5" width="212" height="75" rx="12" fill="#f8fafc" stroke="#d0d7de" />
+    <rect x="16" y="16" width="44" height="44" rx="10" fill="#e0f2fe" />
+    <rect x="29" y="29" width="5" height="5" rx="1" fill="#0284c7" />
+    <rect x="35.5" y="29" width="5" height="5" rx="1" fill="#0284c7" />
+    <rect x="35.5" y="22.5" width="5" height="5" rx="1" fill="#0284c7" />
+    <rect x="42" y="29" width="5" height="5" rx="1" fill="#0284c7" />
+    <path d="M 24 37 H 51 C 50.5 45 45 50 36 50 C 28 50 24.5 45 24 37 Z" fill="#2496ED" />
+    <circle cx="45.5" cy="41.5" r="1.3" fill="#ffffff" />
+    <text x="74" y="36" class="name">Docker</text>
+    <text x="74" y="54" class="role">Containers</text>
+  </g>
+</svg>

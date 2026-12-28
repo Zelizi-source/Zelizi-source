@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Highlights">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131822" />
+      <stop offset="100%" stop-color="#0d1118" />
+    </linearGradient>
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#c084fc" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #f0f6fc; letter-spacing: 0.6px; }
+      .d { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #8b949e; }
+      .pulse1 { animation: glowPulse 4.2s ease-in-out 0s infinite; }
+      .pulse2 { animation: glowPulse 4.2s ease-in-out 1.4s infinite; }
+      .pulse3 { animation: glowPulse 4.2s ease-in-out 2.8s infinite; }
+      @keyframes glowPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g transform="translate(0, 6)">
+    <rect x="0.5" y="0.5" width="287" height="100" rx="12" fill="url(#cardBg)" stroke="#21262d" stroke-width="1" />
+    <rect class="pulse1" x="28" y="0.5" width="232" height="2" rx="1" fill="url(#topEdge)" />
+    <rect x="20" y="26" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1" />
+    <path d="M 38 43 L 31 50 L 38 57 M 50 43 L 57 50 L 50 57 M 46 41 L 42 59" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="84" y="46" class="t">BUILD</text>
+    <text x="84" y="68" class="d">Apps, CLI &amp; Web Tools</text>
+  </g>
+
+  <g transform="translate(306, 6)">
+    <rect x="0.5" y="0.5" width="287" height="100" rx="12" fill="url(#cardBg)" stroke="#21262d" stroke-width="1" />
+    <rect class="pulse2" x="28" y="0.5" width="232" height="2" rx="1" fill="url(#topEdge)" />
+    <rect x="20" y="26" width="48" height="48" rx="12" fill="#6366f1" fill-opacity="0.14" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1" />
+    <rect x="32" y="38" width="24" height="9" rx="2.5" fill="none" stroke="#818cf8" stroke-width="2" />
+    <rect x="32" y="53" width="24" height="9" rx="2.5" fill="none" stroke="#818cf8" stroke-width="2" />
+    <circle cx="37" cy="42.5" r="1.4" fill="#38bdf8" />
+    <circle cx="37" cy="57.5" r="1.4" fill="#c084fc" />
+    <text x="84" y="46" class="t">SERVER</text>
+    <text x="84" y="68" class="d">VPS, Cloud &amp; Automation</text>
+  </g>
+
+  <g transform="translate(612, 6)">
+    <rect x="0.5" y="0.5" width="287" height="100" rx="12" fill="url(#cardBg)" stroke="#21262d" stroke-width="1" />
+    <rect class="pulse3" x="28" y="0.5" width="232" height="2" rx="1" fill="url(#topEdge)" />
+    <rect x="20" y="26" width="48" height="48" rx="12" fill="#c084fc" fill-opacity="0.12" stroke="#c084fc" stroke-opacity="0.32" stroke-width="1" />
+    <rect x="34" y="48" width="20" height="15" rx="3" fill="none" stroke="#c084fc" stroke-width="2" />
+    <path d="M 38 48 V 43 A 6 6 0 0 1 50 43 V 48" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" />
+    <circle cx="44" cy="55.5" r="1.8" fill="#38bdf8" />
+    <text x="84" y="46" class="t">WORKSPACE</text>
+    <text x="84" y="68" class="d">Active Builds in Private</text>
+  </g>
+</svg>
